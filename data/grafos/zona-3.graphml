@@ -1,0 +1,933 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d18" for="edge" attr.name="service" attr.type="string"/>
+<key id="d17" for="edge" attr.name="geometry" attr.type="string"/>
+<key id="d16" for="edge" attr.name="length" attr.type="string"/>
+<key id="d15" for="edge" attr.name="reversed" attr.type="string"/>
+<key id="d14" for="edge" attr.name="ref" attr.type="string"/>
+<key id="d13" for="edge" attr.name="oneway" attr.type="string"/>
+<key id="d12" for="edge" attr.name="name" attr.type="string"/>
+<key id="d11" for="edge" attr.name="maxspeed" attr.type="string"/>
+<key id="d10" for="edge" attr.name="lanes" attr.type="string"/>
+<key id="d9" for="edge" attr.name="highway" attr.type="string"/>
+<key id="d8" for="edge" attr.name="osmid" attr.type="string"/>
+<key id="d7" for="node" attr.name="highway" attr.type="string"/>
+<key id="d6" for="node" attr.name="street_count" attr.type="string"/>
+<key id="d5" for="node" attr.name="x" attr.type="string"/>
+<key id="d4" for="node" attr.name="y" attr.type="string"/>
+<key id="d3" for="graph" attr.name="simplified" attr.type="string"/>
+<key id="d2" for="graph" attr.name="crs" attr.type="string"/>
+<key id="d1" for="graph" attr.name="created_with" attr.type="string"/>
+<key id="d0" for="graph" attr.name="created_date" attr.type="string"/>
+<graph edgedefault="directed"><data key="d0">2026-12-04 15:14:48</data>
+<data key="d1">OSMnx 2.2.0</data>
+<data key="d2">epsg:4326</data>
+<data key="d3">True</data>
+<node id="243207469">
+  <data key="d4">-5.8314996</data>
+  <data key="d5">-35.1831317</data>
+  <data key="d6">3</data>
+</node>
+<node id="243207479">
+  <data key="d4">-5.823197</data>
+  <data key="d5">-35.1833698</data>
+  <data key="d6">3</data>
+</node>
+<node id="501925706">
+  <data key="d4">-5.8315423</data>
+  <data key="d5">-35.1829547</data>
+  <data key="d6">3</data>
+</node>
+<node id="501925738">
+  <data key="d4">-5.823197</data>
+  <data key="d5">-35.18319</data>
+  <data key="d6">3</data>
+</node>
+<node id="2247317612">
+  <data key="d4">-5.82687</data>
+  <data key="d5">-35.1832014</data>
+  <data key="d6">3</data>
+</node>
+<node id="2247317614">
+  <data key="d4">-5.8269754</data>
+  <data key="d5">-35.1832021</data>
+  <data key="d6">3</data>
+</node>
+<node id="2247317616">
+  <data key="d4">-5.8269801</data>
+  <data key="d5">-35.1833759</data>
+  <data key="d6">3</data>
+</node>
+<node id="3061221909">
+  <data key="d4">-5.8268703</data>
+  <data key="d5">-35.1833775</data>
+  <data key="d6">3</data>
+</node>
+<node id="3377030484">
+  <data key="d4">-5.8295197</data>
+  <data key="d5">-35.1820837</data>
+  <data key="d6">1</data>
+</node>
+<node id="3670242468">
+  <data key="d4">-5.8269406</data>
+  <data key="d5">-35.1830771</data>
+  <data key="d6">3</data>
+</node>
+<node id="4749877263">
+  <data key="d4">-5.8287765</data>
+  <data key="d5">-35.1829855</data>
+  <data key="d6">3</data>
+</node>
+<node id="4749877264">
+  <data key="d4">-5.8284817</data>
+  <data key="d5">-35.1819389</data>
+  <data key="d6">1</data>
+</node>
+<node id="4749877265">
+  <data key="d4">-5.8285897</data>
+  <data key="d5">-35.1824324</data>
+  <data key="d6">3</data>
+</node>
+<node id="4749877266">
+  <data key="d4">-5.8288035</data>
+  <data key="d5">-35.1824433</data>
+  <data key="d6">3</data>
+</node>
+<node id="5446635613">
+  <data key="d4">-5.826311</data>
+  <data key="d5">-35.1825249</data>
+  <data key="d6">1</data>
+</node>
+<node id="7050898246">
+  <data key="d4">-5.8269294</data>
+  <data key="d5">-35.1832014</data>
+  <data key="d6">3</data>
+</node>
+<node id="7051202992">
+  <data key="d4">-5.823259</data>
+  <data key="d5">-35.1831911</data>
+  <data key="d6">3</data>
+</node>
+<node id="7051202993">
+  <data key="d4">-5.8232637</data>
+  <data key="d5">-35.1833698</data>
+  <data key="d6">3</data>
+</node>
+<node id="7051202994">
+  <data key="d4">-5.8315146</data>
+  <data key="d5">-35.1829495</data>
+  <data key="d6">3</data>
+</node>
+<node id="7051202996">
+  <data key="d4">-5.8315575</data>
+  <data key="d5">-35.1831394</data>
+  <data key="d6">3</data>
+</node>
+<node id="7051202997">
+  <data key="d4">-5.8315818</data>
+  <data key="d5">-35.1829613</data>
+  <data key="d6">3</data>
+</node>
+<node id="8632980336">
+  <data key="d4">-5.831386</data>
+  <data key="d5">-35.1829254</data>
+  <data key="d7">crossing</data>
+  <data key="d6">3</data>
+</node>
+<node id="8632980337">
+  <data key="d4">-5.8313456</data>
+  <data key="d5">-35.1830723</data>
+  <data key="d7">crossing</data>
+  <data key="d6">3</data>
+</node>
+<node id="8632980339">
+  <data key="d4">-5.8267219</data>
+  <data key="d5">-35.1832006</data>
+  <data key="d7">crossing</data>
+  <data key="d6">3</data>
+</node>
+<node id="8632980340">
+  <data key="d4">-5.8267069</data>
+  <data key="d5">-35.1833627</data>
+  <data key="d7">crossing</data>
+  <data key="d6">3</data>
+</node>
+<node id="8632980341">
+  <data key="d4">-5.8230636</data>
+  <data key="d5">-35.1831926</data>
+  <data key="d7">crossing</data>
+  <data key="d6">3</data>
+</node>
+<node id="8632980342">
+  <data key="d4">-5.823057</data>
+  <data key="d5">-35.1833458</data>
+  <data key="d7">crossing</data>
+  <data key="d6">3</data>
+</node>
+<node id="8636147722">
+  <data key="d4">-5.8332633</data>
+  <data key="d5">-35.1826336</data>
+  <data key="d6">1</data>
+</node>
+<node id="8636147724">
+  <data key="d4">-5.8332568</data>
+  <data key="d5">-35.1828151</data>
+  <data key="d6">3</data>
+</node>
+<node id="8636225870">
+  <data key="d4">-5.8269692</data>
+  <data key="d5">-35.1830117</data>
+  <data key="d6">1</data>
+</node>
+<edge source="243207469" target="7051202996" id="0">
+  <data key="d8">301945481</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">6.494295466532696</data>
+</edge>
+<edge source="243207469" target="8632980337" id="0">
+  <data key="d8">301945481</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">18.341438429533895</data>
+</edge>
+<edge source="243207469" target="7051202994" id="0">
+  <data key="d8">215327678</data>
+  <data key="d9">primary_link</data>
+  <data key="d10">1</data>
+  <data key="d13">False</data>
+  <data key="d15">True</data>
+  <data key="d16">21.89094929328611</data>
+  <data key="d17">LINESTRING (-35.1831317 -5.8314996, -35.1830821 -5.8314769, -35.1830379 -5.8314729, -35.1830017 -5.8314822, -35.1829495 -5.8315146)</data>
+</edge>
+<edge source="243207479" target="7051202993" id="0">
+  <data key="d8">41129587</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">7.416712084339956</data>
+</edge>
+<edge source="243207479" target="8632980342" id="0">
+  <data key="d8">41129587</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">15.792078634103301</data>
+</edge>
+<edge source="243207479" target="501925738" id="0">
+  <data key="d8">215327679</data>
+  <data key="d9">primary_link</data>
+  <data key="d10">1</data>
+  <data key="d13">False</data>
+  <data key="d15">True</data>
+  <data key="d16">23.897964850369465</data>
+  <data key="d17">LINESTRING (-35.1833698 -5.823197, -35.1833222 -5.823158, -35.18329 -5.823143, -35.1832598 -5.823144, -35.1832243 -5.8231636, -35.18319 -5.823197)</data>
+</edge>
+<edge source="501925706" target="7051202994" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">3.1333560369879816</data>
+</edge>
+<edge source="501925706" target="7051202997" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">4.452471525046897</data>
+</edge>
+<edge source="501925706" target="3377030484" id="0">
+  <data key="d8">330709698</data>
+  <data key="d9">service</data>
+  <data key="d13">False</data>
+  <data key="d15">False</data>
+  <data key="d16">665.5011006492598</data>
+  <data key="d17">LINESTRING (-35.1829547 -5.8315423, -35.1828855 -5.8315447, -35.1827735 -5.831568, -35.1827321 -5.8315816, -35.1827133 -5.831603, -35.1826966 -5.8316403, -35.1827234 -5.8328564, -35.1827194 -5.8328991, -35.1826778 -5.8329525, -35.1825973 -5.8329792, -35.182537 -5.8329471, -35.1825048 -5.8329058, -35.1824901 -5.8328391, -35.1824297 -5.8309365, -35.1823962 -5.8293476, -35.1823734 -5.8292848, -35.182317 -5.8292462, -35.1822272 -5.8292382, -35.1821575 -5.8292555, -35.1821038 -5.8292808, -35.1820864 -5.8293302, -35.1820837 -5.8295197)</data>
+</edge>
+<edge source="501925738" target="8632980341" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">14.836212292132839</data>
+</edge>
+<edge source="501925738" target="7051202992" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">6.895168986542987</data>
+</edge>
+<edge source="501925738" target="243207479" id="0">
+  <data key="d8">215327679</data>
+  <data key="d9">primary_link</data>
+  <data key="d10">1</data>
+  <data key="d13">False</data>
+  <data key="d15">False</data>
+  <data key="d16">23.897964850369462</data>
+  <data key="d17">LINESTRING (-35.18319 -5.823197, -35.1832243 -5.8231636, -35.1832598 -5.823144, -35.18329 -5.823143, -35.1833222 -5.823158, -35.1833698 -5.823197)</data>
+</edge>
+<edge source="2247317612" target="8632980339" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">16.468229681060183</data>
+</edge>
+<edge source="2247317612" target="7050898246" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">6.6049879731798065</data>
+</edge>
+<edge source="2247317612" target="3061221909" id="0">
+  <data key="d8">215327681</data>
+  <data key="d9">primary_link</data>
+  <data key="d10">1</data>
+  <data key="d13">False</data>
+  <data key="d15">False</data>
+  <data key="d16">20.612707025953924</data>
+  <data key="d17">LINESTRING (-35.1832014 -5.82687, -35.1832585 -5.826846, -35.183294 -5.8268433, -35.1833356 -5.82685, -35.1833775 -5.8268703)</data>
+</edge>
+<edge source="2247317614" target="7050898246" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">5.115559948221811</data>
+</edge>
+<edge source="2247317614" target="4749877263" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">203.61157299612847</data>
+  <data key="d17">LINESTRING (-35.1832021 -5.8269754, -35.1832081 -5.8277786, -35.183184 -5.8280641, -35.1831465 -5.8282949, -35.1831156 -5.8283976, -35.1829855 -5.8287765)</data>
+</edge>
+<edge source="2247317614" target="2247317616" id="0">
+  <data key="d8">529220788</data>
+  <data key="d9">primary_link</data>
+  <data key="d10">1</data>
+  <data key="d13">False</data>
+  <data key="d15">True</data>
+  <data key="d16">21.334128909216066</data>
+  <data key="d17">LINESTRING (-35.1832021 -5.8269754, -35.1832397 -5.8270021, -35.1832753 -5.8270134, -35.1833155 -5.8270121, -35.1833443 -5.8270021, -35.1833759 -5.8269801)</data>
+</edge>
+<edge source="2247317616" target="3061221909" id="0">
+  <data key="d8">301945481</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">12.210503028129194</data>
+</edge>
+<edge source="2247317616" target="8632980337" id="0">
+  <data key="d8">301945481</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">498.4391923558446</data>
+  <data key="d17">LINESTRING (-35.1833759 -5.8269801, -35.1832974 -5.8275171, -35.1832907 -5.8277832, -35.1832486 -5.8281307, -35.1832169 -5.8283216, -35.1831928 -5.8284083, -35.1830594 -5.8288079, -35.1828817 -5.8292702, -35.1828294 -5.829453, -35.1828066 -5.8295904, -35.1827838 -5.8298826, -35.1827864 -5.8301187, -35.1828052 -5.8303682, -35.1828508 -5.8306177, -35.1829568 -5.8310459, -35.1830723 -5.8313456)</data>
+</edge>
+<edge source="2247317616" target="2247317614" id="0">
+  <data key="d8">529220788</data>
+  <data key="d9">primary_link</data>
+  <data key="d10">1</data>
+  <data key="d13">False</data>
+  <data key="d15">False</data>
+  <data key="d16">21.334128909216066</data>
+  <data key="d17">LINESTRING (-35.1833759 -5.8269801, -35.1833443 -5.8270021, -35.1833155 -5.8270121, -35.1832753 -5.8270134, -35.1832397 -5.8270021, -35.1832021 -5.8269754)</data>
+</edge>
+<edge source="3061221909" target="2247317616" id="0">
+  <data key="d8">301945481</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">12.210503028129194</data>
+</edge>
+<edge source="3061221909" target="8632980340" id="0">
+  <data key="d8">41129587</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">18.245125623028105</data>
+  <data key="d17">LINESTRING (-35.1833775 -5.8268703, -35.1833645 -5.8267192, -35.1833627 -5.8267069)</data>
+</edge>
+<edge source="3061221909" target="2247317612" id="0">
+  <data key="d8">215327681</data>
+  <data key="d9">primary_link</data>
+  <data key="d10">1</data>
+  <data key="d13">False</data>
+  <data key="d15">True</data>
+  <data key="d16">20.612707025953924</data>
+  <data key="d17">LINESTRING (-35.1833775 -5.8268703, -35.1833356 -5.82685, -35.183294 -5.8268433, -35.1832585 -5.826846, -35.1832014 -5.82687)</data>
+</edge>
+<edge source="3377030484" target="501925706" id="0">
+  <data key="d8">330709698</data>
+  <data key="d9">service</data>
+  <data key="d13">False</data>
+  <data key="d15">True</data>
+  <data key="d16">665.5011006492599</data>
+  <data key="d17">LINESTRING (-35.1820837 -5.8295197, -35.1820864 -5.8293302, -35.1821038 -5.8292808, -35.1821575 -5.8292555, -35.1822272 -5.8292382, -35.182317 -5.8292462, -35.1823734 -5.8292848, -35.1823962 -5.8293476, -35.1824297 -5.8309365, -35.1824901 -5.8328391, -35.1825048 -5.8329058, -35.182537 -5.8329471, -35.1825973 -5.8329792, -35.1826778 -5.8329525, -35.1827194 -5.8328991, -35.1827234 -5.8328564, -35.1826966 -5.8316403, -35.1827133 -5.831603, -35.1827321 -5.8315816, -35.1827735 -5.831568, -35.1828855 -5.8315447, -35.1829547 -5.8315423)</data>
+</edge>
+<edge source="3670242468" target="5446635613" id="0">
+  <data key="d8">565556619</data>
+  <data key="d9">service</data>
+  <data key="d13">False</data>
+  <data key="d15">False</data>
+  <data key="d16">127.47979866146463</data>
+  <data key="d17">LINESTRING (-35.1830771 -5.8269406, -35.1830142 -5.8266258, -35.1830037 -5.8263163, -35.1829863 -5.8262803, -35.1829541 -5.8262536, -35.1829112 -5.8262456, -35.1828428 -5.8262469, -35.1825249 -5.826311)</data>
+</edge>
+<edge source="3670242468" target="8636225870" id="0">
+  <data key="d8">754779974</data>
+  <data key="d9">service</data>
+  <data key="d13">False</data>
+  <data key="d15">False</data>
+  <data key="d16">7.9165615634492665</data>
+  <data key="d17">LINESTRING (-35.1830771 -5.8269406, -35.1830352 -5.8269567, -35.1830117 -5.8269692)</data>
+</edge>
+<edge source="3670242468" target="7050898246" id="0">
+  <data key="d8">754779974</data>
+  <data key="d9">service</data>
+  <data key="d13">False</data>
+  <data key="d15">True</data>
+  <data key="d16">13.807014682266333</data>
+  <data key="d17">LINESTRING (-35.1830771 -5.8269406, -35.1831312 -5.8269363, -35.1832014 -5.8269294)</data>
+</edge>
+<edge source="4749877263" target="2247317614" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">203.61157299612847</data>
+  <data key="d17">LINESTRING (-35.1829855 -5.8287765, -35.1831156 -5.8283976, -35.1831465 -5.8282949, -35.183184 -5.8280641, -35.1832081 -5.8277786, -35.1832021 -5.8269754)</data>
+</edge>
+<edge source="4749877263" target="8632980336" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">296.54153973574586</data>
+  <data key="d17">LINESTRING (-35.1829855 -5.8287765, -35.1828139 -5.8292702, -35.1827441 -5.8295557, -35.1827146 -5.8298759, -35.1827079 -5.8301134, -35.1827361 -5.8303775, -35.1827479 -5.8304403, -35.1829254 -5.831386)</data>
+</edge>
+<edge source="4749877263" target="4749877265" id="0">
+  <data key="d8">482115487</data>
+  <data key="d9">service</data>
+  <data key="d18">driveway</data>
+  <data key="d13">False</data>
+  <data key="d15">False</data>
+  <data key="d16">64.61739374472737</data>
+  <data key="d17">LINESTRING (-35.1829855 -5.8287765, -35.1829503 -5.828763, -35.1824324 -5.8285897)</data>
+</edge>
+<edge source="4749877264" target="4749877265" id="0">
+  <data key="d8">482115487</data>
+  <data key="d9">service</data>
+  <data key="d18">driveway</data>
+  <data key="d13">False</data>
+  <data key="d15">True</data>
+  <data key="d16">55.89637132197468</data>
+</edge>
+<edge source="4749877265" target="4749877264" id="0">
+  <data key="d8">482115487</data>
+  <data key="d9">service</data>
+  <data key="d18">driveway</data>
+  <data key="d13">False</data>
+  <data key="d15">False</data>
+  <data key="d16">55.89637132197468</data>
+</edge>
+<edge source="4749877265" target="4749877266" id="0">
+  <data key="d8">754779975</data>
+  <data key="d9">service</data>
+  <data key="d18">driveway</data>
+  <data key="d13">False</data>
+  <data key="d15">False</data>
+  <data key="d16">23.804066524167357</data>
+</edge>
+<edge source="4749877265" target="4749877263" id="0">
+  <data key="d8">482115487</data>
+  <data key="d9">service</data>
+  <data key="d18">driveway</data>
+  <data key="d13">False</data>
+  <data key="d15">True</data>
+  <data key="d16">64.61739374472737</data>
+  <data key="d17">LINESTRING (-35.1824324 -5.8285897, -35.1829503 -5.828763, -35.1829855 -5.8287765)</data>
+</edge>
+<edge source="4749877266" target="4749877265" id="0">
+  <data key="d8">754779975</data>
+  <data key="d9">service</data>
+  <data key="d18">driveway</data>
+  <data key="d13">False</data>
+  <data key="d15">True</data>
+  <data key="d16">23.804066524167357</data>
+</edge>
+<edge source="4749877266" target="4749877266" id="0">
+  <data key="d8">482115488</data>
+  <data key="d9">service</data>
+  <data key="d18">driveway</data>
+  <data key="d13">False</data>
+  <data key="d15">False</data>
+  <data key="d16">75.90776689215878</data>
+  <data key="d17">LINESTRING (-35.1824433 -5.8288035, -35.1826818 -5.8288025, -35.1826999 -5.8288022, -35.1827123 -5.8288112, -35.1827194 -5.8288299, -35.1827207 -5.8288639, -35.182711 -5.8288793, -35.1826986 -5.8288869, -35.1826805 -5.8288913, -35.1824746 -5.8288913, -35.1824579 -5.8288853, -35.1824525 -5.8288759, -35.1824465 -5.8288599, -35.1824433 -5.8288035)</data>
+</edge>
+<edge source="4749877266" target="4749877266" id="1">
+  <data key="d8">482115488</data>
+  <data key="d9">service</data>
+  <data key="d18">driveway</data>
+  <data key="d13">False</data>
+  <data key="d15">True</data>
+  <data key="d16">75.90776689215875</data>
+  <data key="d17">LINESTRING (-35.1824433 -5.8288035, -35.1824465 -5.8288599, -35.1824525 -5.8288759, -35.1824579 -5.8288853, -35.1824746 -5.8288913, -35.1826805 -5.8288913, -35.1826986 -5.8288869, -35.182711 -5.8288793, -35.1827207 -5.8288639, -35.1827194 -5.8288299, -35.1827123 -5.8288112, -35.1826999 -5.8288022, -35.1826818 -5.8288025, -35.1824433 -5.8288035)</data>
+</edge>
+<edge source="5446635613" target="3670242468" id="0">
+  <data key="d8">565556619</data>
+  <data key="d9">service</data>
+  <data key="d13">False</data>
+  <data key="d15">True</data>
+  <data key="d16">127.47979866146463</data>
+  <data key="d17">LINESTRING (-35.1825249 -5.826311, -35.1828428 -5.8262469, -35.1829112 -5.8262456, -35.1829541 -5.8262536, -35.1829863 -5.8262803, -35.1830037 -5.8263163, -35.1830142 -5.8266258, -35.1830771 -5.8269406)</data>
+</edge>
+<edge source="7050898246" target="2247317612" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">6.6049879731798065</data>
+</edge>
+<edge source="7050898246" target="2247317614" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">5.115559948221811</data>
+</edge>
+<edge source="7050898246" target="3670242468" id="0">
+  <data key="d8">754779974</data>
+  <data key="d9">service</data>
+  <data key="d13">False</data>
+  <data key="d15">False</data>
+  <data key="d16">13.807014682266333</data>
+  <data key="d17">LINESTRING (-35.1832014 -5.8269294, -35.1831312 -5.8269363, -35.1830771 -5.8269406)</data>
+</edge>
+<edge source="7051202992" target="501925738" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">6.895168986542987</data>
+</edge>
+<edge source="7051202992" target="8632980339" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">385.06194592419143</data>
+  <data key="d17">LINESTRING (-35.1831911 -5.823259, -35.1831988 -5.8240175, -35.1832001 -5.8266325, -35.1832006 -5.8267219)</data>
+</edge>
+<edge source="7051202992" target="7051202993" id="0">
+  <data key="d8">754818251</data>
+  <data key="d9">primary_link</data>
+  <data key="d10">1</data>
+  <data key="d13">False</data>
+  <data key="d15">True</data>
+  <data key="d16">21.749483144658736</data>
+  <data key="d17">LINESTRING (-35.1831911 -5.823259, -35.183231 -5.8232871, -35.1832632 -5.8232951, -35.1832967 -5.8232971, -35.1833296 -5.8232871, -35.1833698 -5.8232637)</data>
+</edge>
+<edge source="7051202993" target="243207479" id="0">
+  <data key="d8">41129587</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">7.416712084339956</data>
+</edge>
+<edge source="7051202993" target="8632980340" id="0">
+  <data key="d8">41129587</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">384.6809008407243</data>
+  <data key="d17">LINESTRING (-35.1833698 -5.8232637, -35.1833537 -5.8233558, -35.1833269 -5.8234999, -35.1832987 -5.8236453, -35.1832733 -5.8240055, -35.1832639 -5.8253424, -35.1832719 -5.8262029, -35.1832894 -5.8263617, -35.183347 -5.8266018, -35.1833627 -5.8267069)</data>
+</edge>
+<edge source="7051202993" target="7051202992" id="0">
+  <data key="d8">754818251</data>
+  <data key="d9">primary_link</data>
+  <data key="d10">1</data>
+  <data key="d13">False</data>
+  <data key="d15">False</data>
+  <data key="d16">21.74948314465874</data>
+  <data key="d17">LINESTRING (-35.1833698 -5.8232637, -35.1833296 -5.8232871, -35.1832967 -5.8232971, -35.1832632 -5.8232951, -35.183231 -5.8232871, -35.1831911 -5.823259)</data>
+</edge>
+<edge source="7051202994" target="8632980336" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">14.546074149205898</data>
+</edge>
+<edge source="7051202994" target="501925706" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">3.1333560369879816</data>
+</edge>
+<edge source="7051202994" target="243207469" id="0">
+  <data key="d8">215327678</data>
+  <data key="d9">primary_link</data>
+  <data key="d10">1</data>
+  <data key="d13">False</data>
+  <data key="d15">False</data>
+  <data key="d16">21.89094929328611</data>
+  <data key="d17">LINESTRING (-35.1829495 -5.8315146, -35.1830017 -5.8314822, -35.1830379 -5.8314729, -35.1830821 -5.8314769, -35.1831317 -5.8314996)</data>
+</edge>
+<edge source="7051202996" target="243207469" id="0">
+  <data key="d8">301945481</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">6.494295466532696</data>
+</edge>
+<edge source="7051202996" target="7051202997" id="0">
+  <data key="d8">754818252</data>
+  <data key="d9">primary_link</data>
+  <data key="d10">1</data>
+  <data key="d13">False</data>
+  <data key="d15">False</data>
+  <data key="d16">24.521291249635578</data>
+  <data key="d17">LINESTRING (-35.1831394 -5.8315575, -35.1830982 -5.831611, -35.1830694 -5.831625, -35.1830282 -5.8316253, -35.1830034 -5.8316153, -35.1829613 -5.8315818)</data>
+</edge>
+<edge source="7051202997" target="501925706" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">4.452471525046897</data>
+</edge>
+<edge source="7051202997" target="8636147724" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">190.9587428206552</data>
+  <data key="d17">LINESTRING (-35.1829613 -5.8315818, -35.1830459 -5.8320839, -35.1830553 -5.8323067, -35.1830258 -5.8325962, -35.1829842 -5.8327804, -35.1829211 -5.8329805, -35.1828151 -5.8332568)</data>
+</edge>
+<edge source="7051202997" target="7051202996" id="0">
+  <data key="d8">754818252</data>
+  <data key="d9">primary_link</data>
+  <data key="d10">1</data>
+  <data key="d13">False</data>
+  <data key="d15">True</data>
+  <data key="d16">24.52129124963558</data>
+  <data key="d17">LINESTRING (-35.1829613 -5.8315818, -35.1830034 -5.8316153, -35.1830282 -5.8316253, -35.1830694 -5.831625, -35.1830982 -5.831611, -35.1831394 -5.8315575)</data>
+</edge>
+<edge source="8632980336" target="7051202994" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">14.546074149205898</data>
+</edge>
+<edge source="8632980336" target="8632980337" id="0">
+  <data key="d8">931123054</data>
+  <data key="d9">footway</data>
+  <data key="d13">False</data>
+  <data key="d15">True</data>
+  <data key="d16">16.85953968203207</data>
+</edge>
+<edge source="8632980336" target="4749877263" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">296.54153973574586</data>
+  <data key="d17">LINESTRING (-35.1829254 -5.831386, -35.1827479 -5.8304403, -35.1827361 -5.8303775, -35.1827079 -5.8301134, -35.1827146 -5.8298759, -35.1827441 -5.8295557, -35.1828139 -5.8292702, -35.1829855 -5.8287765)</data>
+</edge>
+<edge source="8632980337" target="243207469" id="0">
+  <data key="d8">301945481</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">18.341438429533895</data>
+</edge>
+<edge source="8632980337" target="8632980336" id="0">
+  <data key="d8">931123054</data>
+  <data key="d9">footway</data>
+  <data key="d13">False</data>
+  <data key="d15">False</data>
+  <data key="d16">16.85953968203207</data>
+</edge>
+<edge source="8632980337" target="2247317616" id="0">
+  <data key="d8">301945481</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">498.4391923558446</data>
+  <data key="d17">LINESTRING (-35.1830723 -5.8313456, -35.1829568 -5.8310459, -35.1828508 -5.8306177, -35.1828052 -5.8303682, -35.1827864 -5.8301187, -35.1827838 -5.8298826, -35.1828066 -5.8295904, -35.1828294 -5.829453, -35.1828817 -5.8292702, -35.1830594 -5.8288079, -35.1831928 -5.8284083, -35.1832169 -5.8283216, -35.1832486 -5.8281307, -35.1832907 -5.8277832, -35.1832974 -5.8275171, -35.1833759 -5.8269801)</data>
+</edge>
+<edge source="8632980339" target="2247317612" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">16.468229681060183</data>
+</edge>
+<edge source="8632980339" target="8632980340" id="0">
+  <data key="d8">931123055</data>
+  <data key="d9">footway</data>
+  <data key="d13">False</data>
+  <data key="d15">True</data>
+  <data key="d16">18.00900291207803</data>
+</edge>
+<edge source="8632980339" target="7051202992" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">385.06194592419143</data>
+  <data key="d17">LINESTRING (-35.1832006 -5.8267219, -35.1832001 -5.8266325, -35.1831988 -5.8240175, -35.1831911 -5.823259)</data>
+</edge>
+<edge source="8632980340" target="8632980339" id="0">
+  <data key="d8">931123055</data>
+  <data key="d9">footway</data>
+  <data key="d13">False</data>
+  <data key="d15">False</data>
+  <data key="d16">18.00900291207803</data>
+</edge>
+<edge source="8632980340" target="3061221909" id="0">
+  <data key="d8">41129587</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">18.245125623028105</data>
+  <data key="d17">LINESTRING (-35.1833627 -5.8267069, -35.1833645 -5.8267192, -35.1833775 -5.8268703)</data>
+</edge>
+<edge source="8632980340" target="7051202993" id="0">
+  <data key="d8">41129587</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">384.6809008407243</data>
+  <data key="d17">LINESTRING (-35.1833627 -5.8267069, -35.183347 -5.8266018, -35.1832894 -5.8263617, -35.1832719 -5.8262029, -35.1832639 -5.8253424, -35.1832733 -5.8240055, -35.1832987 -5.8236453, -35.1833269 -5.8234999, -35.1833537 -5.8233558, -35.1833698 -5.8232637)</data>
+</edge>
+<edge source="8632980341" target="501925738" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">True</data>
+  <data key="d16">14.836212292132839</data>
+</edge>
+<edge source="8632980341" target="8632980342" id="0">
+  <data key="d8">931123056</data>
+  <data key="d9">footway</data>
+  <data key="d13">False</data>
+  <data key="d15">True</data>
+  <data key="d16">16.963067851273117</data>
+</edge>
+<edge source="8632980342" target="243207479" id="0">
+  <data key="d8">41129587</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">15.792078634103301</data>
+</edge>
+<edge source="8632980342" target="8632980341" id="0">
+  <data key="d8">931123056</data>
+  <data key="d9">footway</data>
+  <data key="d13">False</data>
+  <data key="d15">False</data>
+  <data key="d16">16.963067851273117</data>
+</edge>
+<edge source="8636147722" target="8636147724" id="0">
+  <data key="d8">931538353</data>
+  <data key="d9">service</data>
+  <data key="d13">False</data>
+  <data key="d15">True</data>
+  <data key="d16">20.47633940358518</data>
+  <data key="d17">LINESTRING (-35.1826336 -5.8332633, -35.1827701 -5.833243, -35.1828151 -5.8332568)</data>
+</edge>
+<edge source="8636147724" target="7051202997" id="0">
+  <data key="d8">41129579</data>
+  <data key="d9">primary</data>
+  <data key="d10">2</data>
+  <data key="d11">70</data>
+  <data key="d12">Avenida Senador Dinarte de Medeiros Mariz</data>
+  <data key="d13">False</data>
+  <data key="d14">RN-301</data>
+  <data key="d15">False</data>
+  <data key="d16">190.9587428206552</data>
+  <data key="d17">LINESTRING (-35.1828151 -5.8332568, -35.1829211 -5.8329805, -35.1829842 -5.8327804, -35.1830258 -5.8325962, -35.1830553 -5.8323067, -35.1830459 -5.8320839, -35.1829613 -5.8315818)</data>
+</edge>
+<edge source="8636147724" target="8636147722" id="0">
+  <data key="d8">931538353</data>
+  <data key="d9">service</data>
+  <data key="d13">False</data>
+  <data key="d15">False</data>
+  <data key="d16">20.47633940358518</data>
+  <data key="d17">LINESTRING (-35.1828151 -5.8332568, -35.1827701 -5.833243, -35.1826336 -5.8332633)</data>
+</edge>
+<edge source="8636225870" target="3670242468" id="0">
+  <data key="d8">754779974</data>
+  <data key="d9">service</data>
+  <data key="d13">False</data>
+  <data key="d15">True</data>
+  <data key="d16">7.9165615634492665</data>
+  <data key="d17">LINESTRING (-35.1830117 -5.8269692, -35.1830352 -5.8269567, -35.1830771 -5.8269406)</data>
+</edge>
+</graph></graphml>
