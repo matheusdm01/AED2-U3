@@ -181,7 +181,6 @@ O uso de IA é permitido no projeto, desde que declarado.
 
 | Modelo | Etapa | Como foi usado | Como o resultado foi revisado |
 | --- | --- | --- | --- |
-| *Modelo usado pela equipe para reorganizar a ideia (preencher)* | Definição do tema | Pedido para reorganizar a ideia do projeto com base no enunciado | A preencher |
 | Claude (Anthropic), modelo Sonnet 5.5 | Planejamento e esqueleto do repositório | Pedido de um plano a partir do enunciado e do repositório modelo, e de um esqueleto com `pontos.csv`, notebook, `gerar_grafo.py`, algoritmos e testes | A preencher: como o grupo leu, executou e corrigiu |
 | Claude (Anthropic), modelo Sonnet 5.5 | Algoritmos (`docs/js/algoritmos.js`) | Adaptação dos algoritmos do repositório modelo para custo em minutos com exposição ao sol | Testes contra o NetworkX (`pytest` e `npm test`); A preencher: demais conferências |
 | Claude (Anthropic), modelo Sonnet 5.5 | Estimativa de sombra (`src/estimar_sombra.py`) | Pedido de um script que projeta a sombra de prédios e árvores do OSM nos trechos de calçada | Testes com geometrias sintéticas; A preencher: conferência com a realidade (por exemplo, comparar com fotos ou com a sombra no mapa em um horário) |
