@@ -8,8 +8,8 @@
 
 | Nome completo | Matrícula | Participação no trabalho |
 | --- | --- | --- |
-| Nome Completo da Pessoa 1 | 20260000000 | A preencher |
-| Nome Completo da Pessoa 2 | 20260000000 | A preencher |
+| Matheus Dantas Melo | 20260000860 | A preencher |
+| Larissa Soares de Souza | 20240078829 | A preencher |
 
 ## O problema
 
