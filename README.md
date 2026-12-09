@@ -14,7 +14,11 @@
 
 ## O problema
 
-Natal tem calçadas ruins, transporte público pouco valorizado e um patrimônio histórico (Ribeira, Cidade Alta, orla) pouco visitado, e andar a pé sob o sol de Natal desestimula quem poderia ocupar esses lugares. Este projeto modela as calçadas e os pontos de visitação como um grafo, com a exposição ao sol de cada trecho em cada horário, e responde a quatro perguntas:
+Natal enfrenta um processo contínuo de sucateamento da infraestrutura urbana. As calçadas são precárias e dificultam a circulação a pé, o espaço público é priorizado para os carros, o que agrava o trânsito, e o transporte coletivo segue negligenciado. Esse abandono também alcança os pontos turísticos e históricos da cidade, da orla de Ponta Negra ao Centro e à Ribeira, onde ficam marcos importantes da memória natalense que hoje são pouco valorizados e pouco ocupados pela população.
+
+Diante desse cenário, este projeto propõe usar os algoritmos de grafos estudados em Algoritmos e Estruturas de Dados II para apoiar a visitação a pontos turísticos de Natal, gerando roteiros a pé. A intenção é incentivar o uso dos espaços públicos, tornar a cidade mais viva e fortalecer os laços sociais, enfraquecidos pela aceleração das rotinas.
+
+Há, porém, um obstáculo concreto: caminhar sob o sol de Natal desestimula justamente quem poderia ocupar esses lugares. Por isso, o projeto modela as calçadas e os pontos de visitação como um grafo, atribuindo a cada trecho a sua exposição ao sol em cada horário, e busca responder a quatro perguntas:
 
 1. Qual é a rota a pé mais curta entre dois pontos de visitação e qual é a mais sombreada, e como elas diferem ao longo do dia?
 2. Quanto trabalho o A* economiza em relação ao Dijkstra para chegar à mesma resposta, e a heurística continua admissível com o custo de sombra?
