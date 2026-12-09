@@ -1,4 +1,0 @@
-# Só para o notebook de obtenção dos dados (notebooks/01_obter_dados.ipynb)
-osmnx>=2.0
-folium
-shapely>=2.0

@@ -1,4 +1,0 @@
-networkx>=3.2
-shapely>=2.0
-geopandas
-pytest>=8.0
