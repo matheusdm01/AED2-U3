@@ -179,6 +179,6 @@ O uso de IA é permitido no projeto, desde que declarado.
 | Claude (Anthropic), modelo Sonnet 5.5 | Algoritmos (`docs/js/algoritmos.js`) | Adaptação dos algoritmos do repositório modelo para custo em minutos com exposição ao sol | Testes contra o NetworkX (`pytest` e `npm test`) |
 | Claude (Anthropic), modelo Sonnet 5.5 | Página web e testes | Pedido de uma página interativa para escolher os locais, calcular os caminhos e montar as rotas turísticas | Resultados comparados com o NetworkX pelos testes em `tests/` e página conferida visualmente |
 | Claude (Anthropic), modelo Sonnet 5.5 | Estimativa de sombra (`src/estimar_sombra.py`) | Pedido de um script que projeta a sombra de prédios e árvores do OSM nos trechos de calçada | Revisão qualitativa: integrantes do grupo visitaram alguns dos locais e confirmaram que o padrão de sombra por horário é condizente com o estimado. Limitação: o OSM não cobre todas as árvores, então a estimativa é aproximada |
-| Claude (Anthropic), modelos Fable 5.2 e Sonnet 5.5 | Este README | Redação da primeira versão e revisão de trechos, como a seção do problema | Lido e ajustado pelos integrantes do grupo |
+| Claude (Anthropic), modelo Sonnet 5.5 | Este README | Redação da primeira versão e revisão de trechos, como a seção do problema | Lido e ajustado pelos integrantes do grupo |
 | Gemini (Google) | Logo da página | Criação da logo da página | Pedimos ajustes e conferimos visualmente se era condizente com os pontos turísticos reais |
 
