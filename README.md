@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | Matheus Dantas Melo | 20260000860 | A preencher |
 | Larissa Soares de Souza | 20240078829 | A preencher |
+| César Augusto Miranda Azevedo | 20240001224 | A preencher |
 
 ## O problema
 
