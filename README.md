@@ -2,7 +2,7 @@
 
 > Projeto final de DCA3702 (Algoritmos e Estrutura de Dados II, UFRN). Roteiros a pé pelos pontos turísticos e culturais de Natal, com rotas que levam em conta a sombra e o horário do dia.
 
-**Página interativa** → `https://matheusdm01.github.io/AED2-U3/` · **Vídeo de apresentação (até 15 min)** → `https://youtu.be/LINK-DO-VIDEO`
+**Página interativa** → `https://matheusdm01.github.io/AED2-U3/` · **Vídeo de apresentação (até 15 min)** → 
 
 ## Equipe
 
