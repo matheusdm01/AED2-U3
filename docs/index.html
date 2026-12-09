@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Roteiros culturais de Natal · DCA3702</title>
   <meta name="description" content="Rotas a pé pelos pontos culturais de Natal que levam em conta a sombra e o horário do dia. Projeto final de DCA3702, UFRN.">
+  <link rel="icon" type="image/png" href="img/logo.png">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="css/estilo.css">
 </head>
@@ -14,17 +15,12 @@
 
   <aside id="painel">
     <header>
+      <img class="logo" src="img/logo.png" alt="Roteiros Culturais de Natal" width="720" height="490">
       <p class="sobretitulo">DCA3702 · Projeto final</p>
-      <h1>Roteiros culturais de Natal</h1>
-      <p class="lead">Escolha dois pontos e compare a rota mais curta com a mais sombreada. Os trechos do mapa mostram a sombra estimada no horário escolhido.</p>
+      <h1 class="so-leitor">Roteiros culturais de Natal</h1>
+      <p class="lead">Escolha dois pontos e compare a rota mais curta com a mais sombreada. Marque a opção de calçadas coloridas para ver a sombra estimada no horário escolhido.</p>
       <div id="aviso" class="aviso" hidden></div>
     </header>
-
-    <section>
-      <h2>Área</h2>
-      <select id="area" aria-label="Área de estudo"></select>
-      <p class="nota">Só existe caminhada entre pontos da mesma área.</p>
-    </section>
 
     <section>
       <h2>Horário e sombra</h2>
@@ -40,8 +36,8 @@
       <div class="legenda" aria-hidden="true">
         <span>sombra</span><i class="gradiente"></i><span>sol</span>
       </div>
-      <label class="check"><input type="checkbox" id="mostrarSombra" checked> Colorir os trechos pela exposição ao sol</label>
-      <label class="check"><input type="checkbox" id="fundo"> Mapa de fundo (OpenStreetMap)</label>
+      <label class="check"><input type="checkbox" id="mostrarSombra"> Mostrar as calçadas coloridas pela exposição ao sol</label>
+      <label class="check"><input type="checkbox" id="fundo" checked> Mapa de fundo (OpenStreetMap)</label>
     </section>
 
     <section>
@@ -89,7 +85,7 @@
 
     <section>
       <h2>Corredor cultural (Kruskal)</h2>
-      <p class="nota">Liga todos os pontos da área com o menor tempo total de caminhada, mostrando quais trechos precisariam de sombra ou calçada prioritária.</p>
+      <p class="nota">Liga os pontos com o menor tempo total de caminhada, mostrando quais trechos precisariam de sombra ou calçada prioritária.</p>
       <div class="botoes">
         <button type="button" id="calcularCorredor">Calcular corredor</button>
         <button type="button" id="limparCorredor">Limpar</button>

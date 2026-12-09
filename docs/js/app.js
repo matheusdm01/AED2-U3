@@ -19,7 +19,7 @@ const estado = {
   dados: null, area: null,
   origem: null, destino: null, fichaDe: null,
   hora: 16, alfa: 4,
-  soGratuitos: false, mostrarSombra: true, mostrarExplorados: true, algoritmo: 'dijkstra',
+  soGratuitos: false, mostrarSombra: false, mostrarExplorados: true, algoritmo: 'dijkstra',
   linhas: [], marcadores: new Map(),
   resultado: null,
   corredorAtivo: false, corredor: null, passo: 0,
@@ -65,7 +65,7 @@ async function iniciar() {
 
   montarMapa();
   montarControles();
-  trocarArea(estado.dados.areas[0].comp);
+  usarTodosOsPontos();
 }
 
 function avisar(mensagens) {
@@ -88,20 +88,16 @@ function montarMapa() {
 }
 
 function montarControles() {
-  const { areas, pontos } = estado.dados;
-  $('area').replaceChildren(...areas.map((a) => Object.assign(document.createElement('option'), {
-    value: String(a.comp), textContent: `${a.nome} · ${a.pontos.length} ${a.pontos.length === 1 ? 'ponto' : 'pontos'}`,
-  })));
+  const { pontos } = estado.dados;
   if (pontos.every((p) => p.gratuito === null || p.gratuito === undefined)) {
     $('soGratuitos').disabled = true;
     $('notaGratuitos').hidden = false;
     $('notaGratuitos').textContent = 'A gratuidade ainda não foi preenchida em data/pontos.csv, então o filtro está desligado.';
   }
 
-  $('area').addEventListener('change', (e) => trocarArea(Number(e.target.value)));
   $('hora').addEventListener('input', (e) => { estado.hora = Number(e.target.value); aoMudarCusto(); });
   $('alfa').addEventListener('input', (e) => { estado.alfa = Number(e.target.value); aoMudarCusto(); });
-  $('mostrarSombra').addEventListener('change', (e) => { estado.mostrarSombra = e.target.checked; recolorir(); });
+  $('mostrarSombra').addEventListener('change', (e) => { estado.mostrarSombra = e.target.checked; desenharTrechos(); });
   $('fundo').addEventListener('change', (e) => {
     if (e.target.checked) { camada.fundo.addTo(mapa); camada.fundo.bringToBack(); } else camada.fundo.remove();
   });
@@ -122,6 +118,7 @@ function montarControles() {
   $('limparCorredor').addEventListener('click', () => { estado.corredorAtivo = false; atualizarCorredor(); });
   $('passo').addEventListener('input', (e) => { estado.passo = Number(e.target.value); desenharCorredor(); atualizarListaPassos(); });
 
+  if ($('fundo').checked) { camada.fundo.addTo(mapa); camada.fundo.bringToBack(); }
   atualizarTextosDeCusto();
 }
 
@@ -129,19 +126,22 @@ function montarControles() {
 
 function indiceAtual() { return indiceDeHorario(estado.hora, estado.dados.horarios); }
 
-function trocarArea(comp) {
-  estado.area = estado.dados.areas.find((a) => a.comp === comp);
+/** A página não separa por zonas: mostra todos os pontos juntos. A rota só existe onde há calçada ligando os dois. */
+function usarTodosOsPontos() {
+  const { grafo, pontos } = estado.dados;
+  estado.area = { pontos, arestas: grafo.arestas.map((_, id) => id) };
   estado.origem = null; estado.destino = null; estado.fichaDe = null;
   estado.corredorAtivo = false; estado.corredor = null;
-  $('area').value = String(comp);
   desenharTrechos();
   atualizarPontos();
-  ajustarVistaDaArea();
+  ajustarVistaDosPontos();
 }
 
+// Os trechos coloridos pela exposição ao sol só são desenhados quando o visitante pede (poluem o mapa).
 function desenharTrechos() {
   camada.trechos.clearLayers();
   estado.linhas = [];
+  if (!estado.mostrarSombra) return;
   const { grafo, coords } = estado.dados;
   for (const id of estado.area.arestas) {
     const e = grafo.arestas[id];
@@ -159,11 +159,8 @@ function recolorir() {
   }
 }
 
-function ajustarVistaDaArea() {
-  const { grafo, coords } = estado.dados;
-  const pts = new Set();
-  for (const id of estado.area.arestas) { pts.add(grafo.arestas[id].a); pts.add(grafo.arestas[id].b); }
-  const limites = L.latLngBounds([...pts].map((n) => coords[n]));
+function ajustarVistaDosPontos() {
+  const limites = L.latLngBounds(estado.area.pontos.map((p) => [p.lat, p.lon]));
   mapa.fitBounds(limites, { padding: [30, 30], maxZoom: 17 });
 }
 
@@ -297,7 +294,29 @@ function mostrarFicha() {
   const ligacao = Object.assign(document.createElement('p'), {
     textContent: `Ligado à calçada mais próxima a ${Math.round(p.distancia_a_malha_m)} m do ponto.`,
   });
-  el.append(titulo, categoria, selo, ligacao);
+  el.append(titulo, categoria, selo);
+  if (p.descricao) el.append(Object.assign(document.createElement('p'), { textContent: p.descricao }));
+  for (const [rotulo, texto] of [['O que fazer', p.o_que_fazer], ['Horário', p.horario], ['Valor', p.valor]]) {
+    if (!texto) continue;
+    const linha = document.createElement('p');
+    linha.append(Object.assign(document.createElement('strong'), { textContent: `${rotulo}: ` }), texto);
+    el.append(linha);
+  }
+  const links = (p.fonte_info || '').split(';').map((t) => t.trim().match(/^https?:\/\/\S+/)?.[0]).filter(Boolean);
+  if (links.length) {
+    const fontes = document.createElement('p');
+    fontes.className = 'fontes';
+    fontes.append('Fontes: ');
+    links.forEach((url, i) => {
+      if (i) fontes.append(' · ');
+      fontes.append(Object.assign(document.createElement('a'), {
+        href: url, textContent: new URL(url).hostname.replace(/^www\./, ''), target: '_blank', rel: 'noopener noreferrer',
+      }));
+    });
+    el.append(fontes);
+  }
+  if (p.foto && p.foto_credito) el.append(Object.assign(document.createElement('p'), { textContent: `Foto: ${p.foto_credito}` }));
+  el.append(ligacao);
 }
 
 /* ------------------------------------------------------------------ custo (horário e peso da sombra) */
@@ -341,7 +360,7 @@ function atualizarRota(ajustarVista) {
   const el = $('resultadoRota');
   el.hidden = false;
   if (!r.sombreada.alcancavel) {
-    $('textoRota').textContent = 'Não há caminho a pé entre esses dois pontos.';
+    $('textoRota').textContent = 'Não há caminho a pé entre esses dois pontos: nenhuma calçada do mapa baixado liga os dois.';
     return;
   }
 
@@ -407,7 +426,7 @@ function atualizarCorredor(ajustarVista = false) {
   if (!c) {
     controlePasso.hidden = true;
     $('listaPassos').replaceChildren();
-    $('medidasCorredor').replaceChildren(Object.assign(document.createElement('dt'), { textContent: 'São necessários ao menos dois pontos na área.' }));
+    $('medidasCorredor').replaceChildren(Object.assign(document.createElement('dt'), { textContent: 'São necessários ao menos dois pontos.' }));
     return;
   }
   controlePasso.hidden = false;
@@ -422,6 +441,7 @@ function atualizarCorredor(ajustarVista = false) {
     ['Custo do corredor (trecho repetido conta uma vez)', textoMin(c.tempoCoberto)],
     ['Calçada a cobrir', textoMetros(c.comprimento)],
     ['Sol no corredor', porcento(c.exposicao)],
+    ...(c.terminais.length - c.aceitas > 1 ? [['Grupos de pontos sem calçada em comum', String(c.terminais.length - c.aceitas)]] : []),
     ['Fator de desvio das rotas pelo corredor', Number.isFinite(c.fatorDeDesvio) ? `${numero(c.fatorDeDesvio, 2)}×` : '—'],
   ];
   $('medidasCorredor').replaceChildren(...linhas.flatMap(([nome, valor]) => [

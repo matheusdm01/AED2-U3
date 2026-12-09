@@ -2,7 +2,7 @@
 
 | Arquivo | O que é | Como foi obtido |
 | --- | --- | --- |
-| `pontos.csv` | Pontos de visitação (museus, galerias, bibliotecas, parques, orla) | Lista feita pelo grupo. Coordenadas obtidas pelo Nominatim e conferidas à mão (coluna `fonte_coord`). Colunas `gratuito`, `zona` e `foto` preenchidas pelo grupo |
+| `pontos.csv` | Pontos de visitação (museus, bibliotecas, parques, patrimônio, orla) | Planilha de fichas do grupo (dez/2026). Coordenadas copiadas do Google Maps (`fonte_coord = manual`). `gratuito` é `sim` ou `nao` (o detalhe, como o ingresso de R$ 1 do Parque das Dunas, fica em `valor`); `zona` é calculada pelo notebook 01; `descricao`, `o_que_fazer`, `horario`, `valor`, `fonte_info` e `foto_credito` aparecem na ficha do ponto na página. Onde a planilha diz "a confirmar", o texto foi mantido |
 | `grafos/*.graphml` | Malha de pedestres de cada zona | OSMnx (`network_type="walk"`), API Overpass, pelo notebook `notebooks/01_obter_dados.ipynb` |
 | `sombra_trechos.csv` | Exposição ao sol (0 a 1) de cada trecho de calçada às 9h, 12h e 16h | `python src/estimar_sombra.py` (premissas no README e no começo do script) |
 

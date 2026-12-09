@@ -2,26 +2,7 @@
 
 > Projeto final de DCA3702 (Algoritmos e Estrutura de Dados II, UFRN). Roteiros a pé pelos pontos turísticos e culturais de Natal, com rotas que levam em conta a sombra e o horário do dia.
 
-**Página interativa** → `` · **Vídeo de apresentação (até 15 min)** → `https://youtu.be/LINK-DO-VIDEO`
-Aplicação: [abrir mapa interativo](https://matheusdm01.github.io/AED2-U3/)
-Vídeo de apresentação: link a inserir após a publicação.
-
-Como executar
-A página é estática, mas precisa ser servida por HTTP para carregar o arquivo de dados docs/data/grafo.json. Não abra index.html diretamente pelo gerenciador de arquivos.
-
-Com Python 3 instalado:
-git clone https://github.com/matheusdm01/AED2-U3.git
-cd AED2-U3
-python3 -m http.server 8000 --directory docs
-
-Abra http://localhost:8000 no navegador. Para encerrar o servidor, pressione Ctrl+C no terminal.
-O que é possível explorar
-- Escolher uma área caminhável e um horário entre 9h e 16h.
-- Comparar a rota mais curta com a rota que considera a exposição ao sol.
-- Ajustar o peso da sombra (α) e observar como ele altera o custo das arestas.
-- Comparar Dijkstra e A* pelo custo e pelo número de nós visitados.
-- Calcular um corredor cultural usando Kruskal.
-- Filtrar pontos gratuitos quando a informação estiver preenchida em data/pontos.csv.
+**Página interativa** → `https://matheusdm01.github.io/AED2-U3/` · **Vídeo de apresentação (até 15 min)** → `https://youtu.be/LINK-DO-VIDEO`
 
 ## Equipe
 
@@ -29,7 +10,6 @@ O que é possível explorar
 | --- | --- | --- |
 | Matheus Dantas Melo | 20260000860 | A preencher |
 | Larissa Soares de Souza | 20240078829 | A preencher |
-| César Augusto Miranda Azevedo | 20240001224 | A preencher |
 
 ## O problema
 

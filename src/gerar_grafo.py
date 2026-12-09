@@ -34,7 +34,7 @@ VEL_PE_M_MIN = 80.0             # 4,8 km/h
 SOL_PADRAO = 0.0                # sem data/sombra_trechos.csv, a sombra fica desligada (exposição 0 em todo trecho)
 TIPO_CALCADA, TIPO_ONIBUS, TIPO_EMBARQUE, TIPO_DESEMBARQUE = 0, 1, 2, 3
 DESEMBARQUE_MIN = 0.1           # tempo mínimo para descer e voltar à calçada
-LIMITE_PONTO_M = 300.0          # avisa se o ponto estiver mais longe do que isso da malha
+LIMITE_PONTO_M = 300.0          # além disso o ponto fica de fora do grafo (a malha da zona não o cobre; rode o notebook 01)
 
 
 def ler_csv(caminho: Path) -> list[dict]:
@@ -110,11 +110,16 @@ def construir(malha: nx.Graph, pontos: list[dict], linhas: list[dict],
         lat, lon = float(p["lat"]), float(p["lon"])
         n, dist = mais_proximo(projetar(lat, lon, lat0, lon0), xy)
         if dist > LIMITE_PONTO_M:
-            avisos.append(f"{p['id']} está a {dist:.0f} m da malha; confira as coordenadas ou a zona")
+            avisos.append(f"ponto fora da malha, ignorado: {p['id']} está a {dist:.0f} m da calçada mais próxima "
+                          "(baixe a malha da zona de novo: notebook 01, seções 2 e 3)")
+            continue
         saida_pontos.append({
             "id": p["id"], "nome": p["nome"], "categoria": p.get("categoria", ""),
             "gratuito": {"sim": True, "nao": False}.get((p.get("gratuito") or "").strip().lower()),
             "zona": p.get("zona", ""), "lat": lat, "lon": lon, "foto": p.get("foto", ""),
+            "foto_credito": p.get("foto_credito", ""),
+            "descricao": p.get("descricao", ""), "o_que_fazer": p.get("o_que_fazer", ""),
+            "horario": p.get("horario", ""), "valor": p.get("valor", ""), "fonte_info": p.get("fonte_info", ""),
             "no": indice[n], "distancia_a_malha_m": round(dist, 1),
         })
 
