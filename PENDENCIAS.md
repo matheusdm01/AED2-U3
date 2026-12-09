@@ -6,8 +6,11 @@
 
 ## Agora (até 06/12)
 - [ ] Subir o projeto no repositório e ativar o Pages (Settings → Pages → Deploy from a branch → `main` → `/docs`); abrir https://matheusdm01.github.io/AED2-U3/ e testar uma rota
-- [ ] `museu-if-cidade-alta`: coordenada ou tirar o ponto (hoje ele fica de fora do grafo)
-- [ ] `gratuito` (sim/nao) e `foto` de cada ponto em `data/pontos.csv`; fotos em `docs/img/` (o filtro "Só gratuitos" da página fica desligado até alguém preencher)
+- [x] `museu-if-cidade-alta` saiu; entrou o Museu de Minérios do RN (IFRN), com coordenada da planilha
+- [ ] **Baixar de novo as malhas** (notebook 01, seções 2 e 3 e depois a 4): 5 pontos novos ou com coordenada nova ficam fora das malhas atuais e estão de fora do `grafo.json` (Parque das Dunas, Via Costeira, NAC UFRN, Museu de Ciências Morfológicas, Parque Ecológico de Capim Macio). Precisa de internet (Overpass); depois `python src/estimar_sombra.py` e `python src/gerar_grafo.py`
+- [x] `gratuito` e textos das fichas em `data/pontos.csv` (vieram da planilha)
+- [ ] `foto` e `foto_credito` de cada ponto (a planilha tem só os links de busca no Wikimedia Commons); fotos em `docs/img/`
+- [ ] Conferir os itens "a confirmar" da planilha (horários, valores, qual unidade do Sesc) e as categorias em branco do Centro de Turismo
 - [ ] Depois de mudar `pontos.csv`: `python src/gerar_grafo.py`, `python tests/test_grafo.py`, `pytest`, `npm test`, `npm run resultados` e atualizar os números do README
 - [ ] Validar a sombra: 2 ou 3 trechos conhecidos, ver se a exposição às 16h faz sentido no mapa
 - [ ] Testar a página no celular e em outro navegador

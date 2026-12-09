@@ -51,8 +51,7 @@ A página publicada em `docs/` roda inteira no navegador, sem servidor. Os cálc
 
 | Recurso | O que o visitante faz | Conteúdo da disciplina |
 | --- | --- | --- |
-| Área | Escolhe uma das áreas caminháveis (grupos de calçadas ligadas entre si que contêm pontos) | Modelagem do problema |
-| Horário e peso da sombra | Move os controles e vê os trechos mudarem de cor, do verde (sombra) ao âmbar (sol), e o custo mudar | Efeito do peso nas arestas |
+| Horário e peso da sombra | Move os controles e vê o custo mudar; com "Mostrar as calçadas coloridas" ligado, vê os trechos mudarem de cor, do verde (sombra) ao âmbar (sol) | Efeito do peso nas arestas |
 | Menor caminho | Clica em dois pontos e compara a rota mais curta com a mais sombreada (distância, tempo e % de sol) | Dijkstra |
 | Dijkstra × A* | Compara o custo e os nós visitados e vê no mapa os nós explorados por cada algoritmo | A* e heurística admissível |
 | Só gratuitos | Filtra os pontos pela coluna `gratuito` do `pontos.csv` | Restrições no grafo |
@@ -114,7 +113,7 @@ A heurística precisa ser admissível, então só pode assumir o trecho mais bar
 ├── docs/                    página publicada pelo GitHub Pages
 │   ├── index.html
 │   ├── css/estilo.css
-│   ├── img/                 fotos dos pontos
+│   ├── img/                 logo e fotos dos pontos
 │   ├── js/algoritmos.js     Heap, Dijkstra, A* e Kruskal
 │   ├── js/rotas.js          áreas, comparação de rotas e corredor
 │   ├── js/app.js            mapa e interface
