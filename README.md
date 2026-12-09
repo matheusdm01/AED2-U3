@@ -156,7 +156,6 @@ npm run resultados             # imprime os números da seção Resultados
 | --- | --- | --- |
 | Malha de pedestres, prédios e árvores | [OpenStreetMap](https://www.openstreetmap.org/copyright), baixados pelo OSMnx (API Overpass) | ODbL |
 | Coordenadas dos pontos | Nominatim (OpenStreetMap) e conferência manual | ODbL / autores |
-| Fotos dos pontos | *A preencher: autor e licença de cada uma* | |
 | Mapa da página | [Leaflet](https://leafletjs.com) 1.9.4, copiado para `docs/vendor/leaflet/` | BSD-2-Clause |
 | Algoritmos e testes | Adaptados do repositório modelo da disciplina | MIT |
 | Código deste repositório | Autores | MIT |
