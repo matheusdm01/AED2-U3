@@ -150,14 +150,6 @@ npm test                       # confere Dijkstra, A* e Kruskal da página com a
 npm run resultados             # imprime os números da seção Resultados
 ```
 
-## Como publicar a página
-
-1. Envie o repositório para o GitHub.
-2. Abra **Settings → Pages**.
-3. Em **Build and deployment**, escolha **Deploy from a branch**, o ramo `main` e a pasta `/docs`.
-4. Aguarde cerca de um minuto e acesse o endereço mostrado na mesma tela.
-5. Atualize o link da página no topo deste README.
-
 ## Dados e licenças
 
 | Item | Origem | Licença |
