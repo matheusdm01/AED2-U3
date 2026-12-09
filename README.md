@@ -187,13 +187,3 @@ O uso de IA é permitido no projeto, desde que declarado.
 | Claude (Anthropic), modelo Sonnet 5.5 | Algoritmos (`docs/js/algoritmos.js`) | Adaptação dos algoritmos do repositório modelo para custo em minutos com exposição ao sol | Testes contra o NetworkX (`pytest` e `npm test`); A preencher: demais conferências |
 | Claude (Anthropic), modelo Sonnet 5.5 | Estimativa de sombra (`src/estimar_sombra.py`) | Pedido de um script que projeta a sombra de prédios e árvores do OSM nos trechos de calçada | Testes com geometrias sintéticas; A preencher: conferência com a realidade (por exemplo, comparar com fotos ou com a sombra no mapa em um horário) |
 
-*Acrescente uma linha para cada nova etapa (página web, textos, vídeo) e para cada modelo usado.*
-
-## Lista de conferência da entrega
-
-- [ ] README com nome completo dos integrantes e a divisão do trabalho
-- [ ] Link da página web funcionando
-- [ ] Link do vídeo de até 15 minutos, com todos os integrantes e a câmera aberta
-- [ ] Declaração de uso de IA preenchida
-- [ ] Instruções para reproduzir os resultados
-- [ ] Submissão feita com o link deste repositório
