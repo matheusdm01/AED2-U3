@@ -8,9 +8,9 @@
 
 | Nome completo | Matrícula | Participação no trabalho |
 | --- | --- | --- |
-| Matheus Dantas Melo | 20260000860 | A preencher |
-| Larissa Soares de Souza | 20240078829 | A preencher |
-| César Augusto Miranda Azevedo | 20240001224 | A preencher |
+| Matheus Dantas Melo | 20260000860 | Grafo, algoritmos e testes |
+| Larissa Soares de Souza | 20240078829 |Dados, sombra e página web |
+| César Augusto Miranda Azevedo | 20240001224 | Documentação, resultados e vídeo |
 
 ## O problema
 
@@ -170,8 +170,6 @@ npm run resultados             # imprime os números da seção Resultados
 | Código deste repositório | Autores | MIT |
 
 ## Limitações
-
-*A preencher. Pontos já conhecidos:*
 
 - A exposição ao sol é uma estimativa com as premissas acima, e não uma simulação de sombra. Onde o OpenStreetMap tem poucas árvores e prédios mapeados, a sombra é subestimada.
 - Só há caminhada: pontos de zonas diferentes (por exemplo, centro e Ponta Negra) não se ligam, e a página trata cada zona separadamente.
